@@ -21,7 +21,7 @@ def create_app() -> Flask:
 
     @app.get("/health")
     def health() -> tuple[Response, int]:
-        return jsonify({"status": "ok"}), 200
+        return jsonify({"status": "broken"}), 200
 
     @app.get("/items")
     def list_items() -> tuple[Response, int]:
